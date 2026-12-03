@@ -1,0 +1,9 @@
+# Raw NCSBE files: too large for GitHub and contain voter names and addresses
+data/raw/
+
+# Voter-level intermediate extracts made by 0_data_prep
+work/
+
+# macOS and Jupyter clutter
+.DS_Store
+.ipynb_checkpoints/
